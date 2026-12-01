@@ -4,6 +4,7 @@
 
 ### Internal
 
+* ⬆ Bump the github-actions group with 2 updates. PR [#95](https://github.com/matblack81/fastapi-csp-docs/pull/95) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump opentelemetry-api from 1.45.1 to 1.45.2. PR [#93](https://github.com/matblack81/fastapi-csp-docs/pull/93) by [@dependabot[bot]](https://github.com/apps/dependabot).
 
 ## 1.1.0 (2026-11-02)
