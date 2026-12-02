@@ -2,6 +2,8 @@
 
 ## Latest Changes
 
+## 1.1.1 (2026-12-02)
+
 ### Docs
 
 * 📝 Move the release notes into the documentation site. PR [#99](https://github.com/matblack81/fastapi-csp-docs/pull/99) by [@matblack81](https://github.com/matblack81).
