@@ -47,7 +47,7 @@ Homepage = "https://fastapi-csp-docs.matblack81.com/"
 Repository = "https://github.com/matblack81/fastapi-csp-docs"
 Issues = "https://github.com/matblack81/fastapi-csp-docs/issues"
 Documentation = "https://fastapi-csp-docs.matblack81.com/"
-Changelog = "https://fastapi-csp-docs.matblack81.com/changelog/"
+Changelog = "https://fastapi-csp-docs.matblack81.com/release-notes/"
 
 [dependency-groups]
 dev = [

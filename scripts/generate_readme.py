@@ -40,7 +40,7 @@ HEADER = f"""<p align="center">
 
 FOOTER = f"""## Release Notes
 
-[Release notes]({SITE_URL}changelog/)
+[Release notes]({SITE_URL}release-notes/)
 
 ---
 

@@ -94,7 +94,7 @@ The directives of this policy, self-hosted assets and the other options are in t
 
 ## Release Notes
 
-[Release notes](https://fastapi-csp-docs.matblack81.com/changelog/)
+[Release notes](https://fastapi-csp-docs.matblack81.com/release-notes/)
 
 ---
 
