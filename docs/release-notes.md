@@ -2,6 +2,10 @@
 
 ## Latest Changes
 
+### Docs
+
+* 📝 Move the release notes into the documentation site. PR [#99](https://github.com/matblack81/fastapi-csp-docs/pull/99) by [@matblack81](https://github.com/matblack81).
+
 ### Internal
 
 * ⬆ Bump the python-packages group across 1 directory with 10 updates. PR [#96](https://github.com/matblack81/fastapi-csp-docs/pull/96) by [@dependabot[bot]](https://github.com/apps/dependabot).
