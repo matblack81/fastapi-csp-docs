@@ -4,6 +4,7 @@
 
 ### Internal
 
+* ⬆️ Upgrade anyio to unblock the pytest 9.2 bump. PR [#98](https://github.com/matblack81/fastapi-csp-docs/pull/98) by [@matblack81](https://github.com/matblack81).
 * ⬆ Bump fastapi from 0.162.0 to 0.162.5. PR [#97](https://github.com/matblack81/fastapi-csp-docs/pull/97) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump the github-actions group with 2 updates. PR [#95](https://github.com/matblack81/fastapi-csp-docs/pull/95) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump opentelemetry-api from 1.45.1 to 1.45.2. PR [#93](https://github.com/matblack81/fastapi-csp-docs/pull/93) by [@dependabot[bot]](https://github.com/apps/dependabot).
