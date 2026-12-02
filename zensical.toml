@@ -29,7 +29,7 @@ nav = [
   ] },
   { "Reference" = "reference.md" },
   { "Examples" = "examples.md" },
-  { "Release notes" = "changelog.md" },
+  { "Release notes" = "release-notes.md" },
 ]
 
 [project.theme]
@@ -118,7 +118,7 @@ pymdownx.highlight.anchor_linenums = true
 pymdownx.highlight.line_spans = "__span"
 pymdownx.highlight.pygments_lang_class = true
 pymdownx.inlinehilite = {}
-# Pages include whole files (docs_src/, the root release-notes.md) with `--8<--`; a missing one fails the build.
+# Pages include whole files (docs_src/, examples/) with `--8<--`; a missing one fails the build.
 pymdownx.snippets.base_path = ["."]
 pymdownx.snippets.check_paths = true
 pymdownx.superfences = {}
