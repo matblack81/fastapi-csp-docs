@@ -2,6 +2,10 @@
 
 ## Latest Changes
 
+### Internal
+
+* ⬆ Bump pre-commit hooks. PR [#101](https://github.com/matblack81/fastapi-csp-docs/pull/101) by [@matblack81](https://github.com/matblack81).
+
 ## 1.1.1 (2026-12-02)
 
 ### Docs
