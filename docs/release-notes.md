@@ -4,6 +4,7 @@
 
 ### Internal
 
+* 🔧 Tolerate the OpenTelemetry deprecation warning from FastAPI 0.162.5 on Python 3.10. PR [#102](https://github.com/matblack81/fastapi-csp-docs/pull/102) by [@matblack81](https://github.com/matblack81).
 * ⬆ Bump pre-commit hooks. PR [#101](https://github.com/matblack81/fastapi-csp-docs/pull/101) by [@matblack81](https://github.com/matblack81).
 
 ## 1.1.1 (2026-12-02)
