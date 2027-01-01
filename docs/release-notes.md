@@ -2,6 +2,10 @@
 
 ## Latest Changes
 
+### Internal
+
+* ⬆️ Upgrade FastAPI to 0.170.9. PR [#107](https://github.com/matblack81/fastapi-csp-docs/pull/107) by [@matblack81](https://github.com/matblack81).
+
 ## 1.1.2 (2026-12-12)
 
 ### Internal
